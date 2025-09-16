@@ -1,0 +1,38 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer ring -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="0.9"
+                android:startColor="#8822D4FF"
+                android:endColor="#4422D4FF"/>
+            <stroke
+                android:width="3dp"
+                android:color="#22D4FF"/>
+        </shape>
+    </item>
+    <!-- Inner circle -->
+    <item android:top="15dp" android:bottom="15dp" android:left="15dp" android:right="15dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="0.7"
+                android:startColor="#FFFFFF"
+                android:endColor="#E0E0E0"/>
+            <stroke
+                android:width="2dp"
+                android:color="#40C4FF"/>
+        </shape>
+    </item>
+    <!-- Core -->
+    <item android:top="25dp" android:bottom="25dp" android:left="25dp" android:right="25dp">
+        <shape android:shape="oval">
+            <solid android:color="#22D4FF"/>
+        </shape>
+    </item>
+</layer-list>
